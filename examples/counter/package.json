@@ -7,6 +7,7 @@
     "dev": "vite"
   },
   "dependencies": {
+    "@css-hooks/core": "4.0.0-next.113",
     "@effect/ui": "workspace:*",
     "@effect/ui-kit": "workspace:*",
     "effect": "^4.1.6"
@@ -14,8 +15,6 @@
   "devDependencies": {
     "@effect/ui-devtools": "workspace:*",
     "@effect/vitest": "^4.1.6",
-    "@tailwindcss/vite": "^4.3.5",
-    "tailwindcss": "^4.3.5",
     "vite": "^8.3.6"
   }
 }
